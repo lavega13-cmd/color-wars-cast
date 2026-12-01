@@ -43,3 +43,6 @@ next-env.d.ts
 # grading output and caches
 .grading/
 .vitest-cache/
+
+# Local session checkpoints (not part of the course work)
+control/
